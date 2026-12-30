@@ -1,0 +1,18 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+android {
+    namespace 'com.zip2apk.converter'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.zip2apk.converter'
+        minSdk 23
+        targetSdk 35
+        versionCode 3
+        versionName '0.3.0'
+    }
+}
+dependencies {
+    implementation 'androidx.core:core-ktx:1.15.0'
+}
